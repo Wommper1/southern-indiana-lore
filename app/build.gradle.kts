@@ -85,6 +85,8 @@ android {
           "--add-opens=java.base/java.net=ALL-UNNAMED",
           "--add-opens=java.base/java.time=ALL-UNNAMED",
           "--add-opens=java.base/jdk.internal.misc=ALL-UNNAMED",
+          // FileDescriptorInterceptor uses jdk.internal.access.SharedSecrets.
+          "--add-exports=java.base/jdk.internal.access=ALL-UNNAMED",
         )
       }
     }
