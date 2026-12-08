@@ -17,7 +17,9 @@ base { archivesName.set("SouthernIndianaLore-$appVersionName") }
 
 android {
   namespace = "com.example"
-  compileSdk { version = release(36) { minorApiLevel = 1 } }
+  // Compose BOM 2026.11.01 (material3 1.5, animation 1.13) requires compiling against API 37.
+  // targetSdk stays 36: this changes what the app is built against, not how it behaves.
+  compileSdk { version = release(37) }
 
   defaultConfig {
     applicationId = "com.aistudio.southernindianalore.qvmtzy"
