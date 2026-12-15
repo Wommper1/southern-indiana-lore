@@ -20,7 +20,7 @@ runner = "1.6.2"
 coilCompose = "2.7.0"
 kotlinxCoroutinesAndroid = "1.10.2"
 kotlinxCoroutinesCore = "1.10.2"
-playServicesLocation = "21.3.0"
+playServicesLocation = "21.4.0"
 robolectric = "4.17"
 roborazzi = "1.81.0"
 
