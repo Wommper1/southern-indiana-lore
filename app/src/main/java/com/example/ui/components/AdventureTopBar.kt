@@ -349,7 +349,7 @@ fun AdventureTopBar(
                         )
                         StatBadge(
                             icon = Icons.Default.CheckCircle,
-                            label = "v1.0.1",
+                            label = "v1.1.0",
                             tint = GildedGoldBright,
                             modifier = Modifier.weight(0.9f)
                         )
