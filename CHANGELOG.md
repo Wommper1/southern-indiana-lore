@@ -6,7 +6,14 @@ app follows [Semantic Versioning](https://semver.org/). The lore pack has its ow
 
 ## [Unreleased]
 
-### Changed (lore pack 1.13.0)
+## [1.1.0] - 2026-12-23
+
+App version 1.1.0 (version code 3), lore pack 1.13.0. The **Android app** and the **web atlas** are listed separately:
+the web atlas is published from `main` on its own and is not part of the APK.
+
+### Android app
+
+#### Changed (lore pack 1.13.0, also in the web atlas)
 
 - Rechecked the four Unverified entries. **Milltown Blue River Bridge** is now Plausible: a second source confirms the
   1862 covered bridge and the 1913 pony truss (rehabilitated 1977). **Greenville** is renamed "Greenville & the Fire of
@@ -14,15 +21,29 @@ app follows [Semantic Versioning](https://semver.org/). The lore pack has its ow
   unsupported mineral-springs resort story is kept only as a labeled local telling. Twelve Mile Island and Falling Run
   stay Unverified. See `docs/VERIFICATION_LOG.md`, fourth round.
 
-### Added (lore pack 1.13.0)
+#### Added (lore pack 1.13.0, also in the web atlas)
 
 - Six new sites, bringing the pack to 58 sites in 18 counties: West Baden Springs Hotel (Orange), Lincoln Boyhood
   National Memorial (Spencer, a new county), Angel Mounds (Vanderburgh), Grouseland (Knox), Pigeon Roost Memorial
   (Scott) and Lanier Mansion (Jefferson). Four carry Official Source for confirmed national designations; Grouseland
-  and Pigeon Roost are Plausible because sources disagree on details. Three web atlas tours now include them.
+  and Pigeon Roost are Plausible because sources disagree on details.
 
-### Added (web atlas)
+#### Changed (app and build)
 
+- The map's Greenville jump button, and the version shown on screen and in dossier and GPX exports, are updated.
+- Libraries updated: Jetpack Compose BOM 2024.09.00 to 2026.11.01 and Room 2.7.0 to 2.8.5. Because of this the app is now
+  compiled against Android API 37; it still targets API 36 and still runs on API 24 (Android 7.0) and newer.
+- Build and test tools updated: Gradle 9.5.0 to 9.9.3, Robolectric 4.16.1 to 4.17, Roborazzi 1.59.0 to 1.81.0.
+
+#### Fixed
+
+- The Library's "no results" message said there were 52 entries; it now says 58.
+
+### Web atlas
+
+#### Added
+
+- Three driving tours include the six new sites.
 - Street map: OpenStreetMap data (packaged by Protomaps) drawn on the device with MapLibre, served from the atlas's
   own address, with "Save map for offline". Built at deploy time by `scripts/build_basemap.sh`; the schematic map
   remains as a fallback.
@@ -35,7 +56,7 @@ app follows [Semantic Versioning](https://semver.org/). The lore pack has its ow
   "Suggest a site" issue form.
 - Install banner (with iPhone Add to Home Screen steps) and a "new version ready" banner.
 
-### Changed (web atlas)
+#### Changed
 
 - Easier for everyone: a welcome screen on the first visit with three big choices (near me, a driving tour, browse);
   a plain-English Help tab (home screen install steps, location, privacy, labels, tours, backups); site pages lead
@@ -51,6 +72,11 @@ app follows [Semantic Versioning](https://semver.org/). The lore pack has its ow
 - The privacy rule "no browser storage" is now "browser storage only for the visitor's own journal, in one module,
   never holding a position"; tests enforce it. The About page says what is kept and how to delete it.
 - `scripts/serve_site.py` supports HTTP range requests.
+
+### Repository
+
+- A new "Suggest a site" issue form, a project case study, and Dependabot now groups GitHub Actions updates.
+- Windows checkouts no longer report `gradlew.bat` as changed or fail the atlas data check over line endings.
 
 ## [1.0.1] - 2026-10-21
 

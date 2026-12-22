@@ -427,7 +427,7 @@ fun LibraryBookcaseScreen(
                         contentAlignment = Alignment.Center
                     ) {
                         Text(
-                            text = "No leather-bound volumes match your search. Clear filters to explore all 52 archives.",
+                            text = "No leather-bound volumes match your search. Clear filters to explore all 58 archives.",
                             style = MaterialTheme.typography.bodyMedium,
                             color = Color(0xFF78716C),
                             textAlign = TextAlign.Center

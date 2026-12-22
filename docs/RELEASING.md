@@ -47,11 +47,11 @@ The APK appears in `app\build\outputs\apk\release\` as `SouthernIndianaLore-<ver
 
 ```powershell
 # Size and hash (put both in the release notes)
-Get-Item .\app\build\outputs\apk\release\SouthernIndianaLore-1.0.1-release.apk | Select-Object Name, Length
-Get-FileHash .\app\build\outputs\apk\release\SouthernIndianaLore-1.0.1-release.apk -Algorithm SHA256
+Get-Item .\app\build\outputs\apk\release\SouthernIndianaLore-1.1.0-release.apk | Select-Object Name, Length
+Get-FileHash .\app\build\outputs\apk\release\SouthernIndianaLore-1.1.0-release.apk -Algorithm SHA256
 
 # The signer must match the fingerprint above (apksigner is in the Android SDK build-tools folder)
-apksigner verify --print-certs .\app\build\outputs\apk\release\SouthernIndianaLore-1.0.1-release.apk
+apksigner verify --print-certs .\app\build\outputs\apk\release\SouthernIndianaLore-1.1.0-release.apk
 ```
 
 If the "certificate SHA-256 digest" does not match the fingerprint above, **stop**: it was signed with a different key and
@@ -62,7 +62,7 @@ cannot update existing installs.
 1. Copy the APK to a folder outside the repository and write a `SHA256SUMS.txt` beside it.
 2. Fill in the placeholders in the release notes (`docs/RELEASE_NOTES_v<version>.md`), remove the draft box, and merge that
    change through a pull request.
-3. Tag the commit (`git tag -a v1.0.1 -m "..."`, then push the tag). CI builds a debug APK and creates the release;
+3. Tag the commit (`git tag -a v1.1.0 -m "..."`, then push the tag). CI builds a debug APK and creates the release;
    edit that release, paste the notes, upload the signed APK and `SHA256SUMS.txt`, and delete the debug APK.
 4. Download the APK from the public release page and check that its hash matches.
 

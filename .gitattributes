@@ -23,3 +23,4 @@ site/**/*.mjs text eol=lf
 site/**/*.md text eol=lf
 site/**/*.pbf binary
 site/**/*.pmtiles binary
+site/vendor/**/LICENSE text eol=lf
